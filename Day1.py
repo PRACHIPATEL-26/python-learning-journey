@@ -1,4 +1,4 @@
-#Day 1
+#Day 1 : 30 Days of python programming
 import math
 print(2+3)
 print(3-1)
