@@ -1,4 +1,4 @@
-#Day 2 : 30 Days of python programming
+# Day 2 : 30 Days of python programming
 first_name="Prachi"
 last_name="Patel"
 full_name="Prachi Patel"
