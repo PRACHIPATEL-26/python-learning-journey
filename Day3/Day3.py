@@ -105,9 +105,9 @@ complexNum= 3+8j
 # print(years*365*24*60*60)
 
 #print table using nested loops
-for i in range(1,6):
-    for j in range(1,6):
-        print(i*i,end=" ")
-    print("")
+# for i in range(1,6):
+#     for j in range(1,6):
+#         print(i*i,end=" ")
+#     print("")
     
 
